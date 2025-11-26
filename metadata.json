@@ -1,0 +1,5 @@
+{
+  "name": "简历架构师 AI",
+  "description": "上传您喜欢的模板和您当前的简历。AI 将使用 Tailwind CSS 重构您的简历，完美匹配目标风格。",
+  "requestFramePermissions": []
+}
